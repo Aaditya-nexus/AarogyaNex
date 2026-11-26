@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.7);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(71, 85, 105, 0.5);
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.8);
+}
+
+/* =========================================================
+   AarogyaNex Bespoke Animated Brand Logo Keyframes
+   ========================================================= */
+@keyframes anx-orbit-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes anx-orbit-counter {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes anx-ecg-sweep {
+  0% {
+    stroke-dashoffset: 100;
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -100;
+    opacity: 0.85;
+  }
+}
+
+@keyframes anx-aura-breathe {
+  0%, 100% {
+    transform: scale(0.92);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.72;
+  }
+}
+
+@keyframes anx-cross-breathe {
+  0%, 100% {
+    transform: scale(0.985);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.025);
+    opacity: 1;
+  }
+}
+
+@keyframes anx-peak-pulse {
+  0%, 100% {
+    transform: scale(0.7);
+    opacity: 0.45;
+  }
+  45% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+  70% {
+    transform: scale(0.85);
+    opacity: 0.6;
+  }
+}
+
+@keyframes anx-sheen-pass {
+  0%, 62% {
+    transform: translateX(-110px);
+    opacity: 0;
+  }
+  74% {
+    opacity: 1;
+  }
+  92%, 100% {
+    transform: translateX(115px);
+    opacity: 0;
+  }
+}
+
+@keyframes anx-logo-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes anx-logo-energy-pulse {
+  0%, 100% {
+    filter: brightness(1) saturate(1.04);
+  }
+  45% {
+    filter: brightness(1.13) saturate(1.16);
+  }
+  70% {
+    filter: brightness(1.03) saturate(1.06);
+  }
+}
+
+@keyframes anx-medallion-pulse {
+  0%, 100% {
+    filter: brightness(1.02) contrast(1.04);
+  }
+  50% {
+    filter: brightness(1.16) contrast(1.08);
+  }
+}
+
+@keyframes anx-hero-sheen {
+  0%, 58% {
+    transform: translateX(-160%) skewX(-24deg);
+    opacity: 0;
+  }
+  72% {
+    opacity: 0.9;
+  }
+  92%, 100% {
+    transform: translateX(340%) skewX(-24deg);
+    opacity: 0;
+  }
+}
+
+.anx-orbit-spin {
+  animation: anx-orbit-spin 14s linear infinite;
+}
+
+.anx-orbit-counter {
+  animation: anx-orbit-counter 22s linear infinite;
+}
+
+.anx-ecg-sweep {
+  animation: anx-ecg-sweep 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.anx-aura-breathe {
+  animation: anx-aura-breathe 3.2s ease-in-out infinite;
+}
+
+.anx-cross-breathe {
+  animation: anx-cross-breathe 2.8s ease-in-out infinite;
+}
+
+.anx-peak-pulse {
+  animation: anx-peak-pulse 2.4s ease-in-out infinite;
+}
+
+.anx-sheen-pass {
+  animation: anx-sheen-pass 5.2s ease-in-out infinite;
+}
+
+.anx-logo-float {
+  animation: anx-logo-float 4.2s ease-in-out infinite;
+}
+
+.anx-logo-energy-pulse {
+  animation: anx-logo-energy-pulse 2.8s ease-in-out infinite;
+}
+
+.anx-medallion-pulse {
+  animation: anx-medallion-pulse 3.0s ease-in-out infinite;
+}
+
+.anx-hero-sheen {
+  animation: anx-hero-sheen 4.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anx-orbit-spin,
+  .anx-orbit-counter,
+  .anx-ecg-sweep,
+  .anx-aura-breathe,
+  .anx-cross-breathe,
+  .anx-peak-pulse,
+  .anx-sheen-pass,
+  .anx-logo-float,
+  .anx-logo-energy-pulse,
+  .anx-medallion-pulse,
+  .anx-hero-sheen {
+    animation: none !important;
+  }
+}
+

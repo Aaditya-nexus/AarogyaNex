@@ -1,0 +1,933 @@
+{
+  "users": [
+    {
+      "id": "USR-001",
+      "name": "Aaditya Sahay",
+      "email": "admin@aihms.org",
+      "role": "admin",
+      "department": "Hospital Administration",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "phone": "+1 (555) 019-2831"
+    },
+    {
+      "id": "USR-002",
+      "name": "Dr. Sarah Smith",
+      "email": "doctor.smith@aihms.org",
+      "role": "doctor",
+      "department": "Cardiology",
+      "specialty": "Interventional Cardiology",
+      "avatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=150",
+      "phone": "+1 (555) 014-9922"
+    },
+    {
+      "id": "USR-003",
+      "name": "Chloe Lin",
+      "email": "reception@aihms.org",
+      "role": "receptionist",
+      "department": "Front Desk & Patient Admissions",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150",
+      "phone": "+1 (555) 018-4411"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "DOC-001",
+      "name": "Dr. Sarah Smith",
+      "email": "doctor.smith@aihms.org",
+      "department": "Cardiology",
+      "specialization": "Interventional Cardiology & Heart Failure",
+      "qualification": "MD, FACC, Harvard Medical School",
+      "phone": "+1 (555) 014-9922",
+      "availability": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "shift": "08:00 AM - 04:00 PM",
+        "room": "Cardio Suite 302"
+      },
+      "activePatients": 14
+    },
+    {
+      "id": "DOC-002",
+      "name": "Dr. Marcus Vance",
+      "email": "marcus.vance@aihms.org",
+      "department": "Neurology",
+      "specialization": "Stroke & Neurocritical Care",
+      "qualification": "MD, PhD, Johns Hopkins Medicine",
+      "phone": "+1 (555) 015-8833",
+      "availability": {
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "shift": "09:00 AM - 05:00 PM",
+        "room": "Neuro Lab 410"
+      },
+      "activePatients": 11
+    },
+    {
+      "id": "DOC-003",
+      "name": "Dr. Elena Rostova",
+      "email": "elena.rostova@aihms.org",
+      "department": "Pulmonology",
+      "specialization": "Critical Care & Respiratory Failure",
+      "qualification": "MD, FCCP, Oxford University",
+      "phone": "+1 (555) 016-7744",
+      "availability": {
+        "days": [
+          "Tuesday",
+          "Thursday",
+          "Saturday"
+        ],
+        "shift": "08:30 AM - 04:30 PM",
+        "room": "Pulmonary Clinic 205"
+      },
+      "activePatients": 16
+    },
+    {
+      "id": "DOC-004",
+      "name": "Dr. James Wilson",
+      "email": "james.wilson@aihms.org",
+      "department": "Orthopedics",
+      "specialization": "Trauma & Joint Reconstruction",
+      "qualification": "MS (Ortho), Stanford University",
+      "phone": "+1 (555) 017-6655",
+      "availability": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Friday"
+        ],
+        "shift": "09:00 AM - 03:00 PM",
+        "room": "Surgical Wing B1"
+      },
+      "activePatients": 9
+    },
+    {
+      "id": "DOC-005",
+      "name": "Dr. Priya Nair",
+      "email": "priya.nair@aihms.org",
+      "department": "Pediatrics",
+      "specialization": "Pediatric Pulmonology & Neonatology",
+      "qualification": "MD (Peds), FAAP, Columbia University",
+      "phone": "+1 (555) 018-5566",
+      "availability": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Thursday",
+          "Friday"
+        ],
+        "shift": "09:30 AM - 05:30 PM",
+        "room": "Pediatric Care 108"
+      },
+      "activePatients": 12
+    }
+  ],
+  "patients": [
+    {
+      "id": "PAT-001",
+      "patientId": "PAT-2024-001",
+      "name": "Eleanor Vance",
+      "age": 62,
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "phone": "+1 (555) 234-5678",
+      "email": "eleanor.vance@example.com",
+      "address": "742 Evergreen Terrace, Sector 4",
+      "emergencyContact": {
+        "name": "David Vance",
+        "relation": "Spouse",
+        "phone": "+1 (555) 234-5679"
+      },
+      "medicalHistory": [
+        "Hypertension (10 yrs)",
+        "Type 2 Diabetes",
+        "Coronary Artery Disease"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Sulfa Drugs"
+      ],
+      "currentMedications": [
+        "Metformin 500mg",
+        "Lisinopril 10mg",
+        "Atorvastatin 20mg"
+      ],
+      "vitalSigns": {
+        "bloodPressure": "142/88",
+        "heartRate": 82,
+        "spO2": 96,
+        "temperature": 37.1,
+        "respiratoryRate": 18,
+        "recordedAt": "2026-11-05 08:30"
+      },
+      "assignedDoctorId": "DOC-001",
+      "ward": "Cardiac Stepdown",
+      "bedNumber": "CSD-04",
+      "registrationDate": "2026-10-12",
+      "status": "Inpatient"
+    },
+    {
+      "id": "PAT-002",
+      "patientId": "PAT-2024-002",
+      "name": "Robert Martinez",
+      "age": 48,
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "phone": "+1 (555) 876-5432",
+      "email": "robert.m@example.com",
+      "address": "108 West Oak St, Suite 2B",
+      "emergencyContact": {
+        "name": "Maria Martinez",
+        "relation": "Wife",
+        "phone": "+1 (555) 876-5433"
+      },
+      "medicalHistory": [
+        "Asthma (Mild persistent)",
+        "Hyperlipidemia"
+      ],
+      "allergies": [
+        "Aspirin",
+        "Ibuprofen (NSAIDs)"
+      ],
+      "currentMedications": [
+        "Albuterol Inhaler",
+        "Rosuvastatin 10mg"
+      ],
+      "vitalSigns": {
+        "bloodPressure": "128/78",
+        "heartRate": 74,
+        "spO2": 98,
+        "temperature": 36.8,
+        "respiratoryRate": 16,
+        "recordedAt": "2026-11-05 09:15"
+      },
+      "assignedDoctorId": "DOC-003",
+      "ward": "General Ward A",
+      "bedNumber": "GWA-02",
+      "registrationDate": "2026-10-28",
+      "status": "Inpatient"
+    },
+    {
+      "id": "PAT-003",
+      "patientId": "PAT-2024-003",
+      "name": "Sophia Chen",
+      "age": 29,
+      "gender": "Female",
+      "bloodGroup": "B+",
+      "phone": "+1 (555) 345-6789",
+      "email": "sophia.chen@example.com",
+      "address": "45 Lotus Blossom Way",
+      "emergencyContact": {
+        "name": "Kenneth Chen",
+        "relation": "Brother",
+        "phone": "+1 (555) 345-6780"
+      },
+      "medicalHistory": [
+        "Migraine with aura",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "currentMedications": [
+        "Levothyroxine 75mcg",
+        "Sumatriptan 50mg PRN"
+      ],
+      "vitalSigns": {
+        "bloodPressure": "118/72",
+        "heartRate": 68,
+        "spO2": 99,
+        "temperature": 36.6,
+        "respiratoryRate": 14,
+        "recordedAt": "2026-11-04 14:00"
+      },
+      "assignedDoctorId": "DOC-002",
+      "registrationDate": "2026-11-01",
+      "status": "Outpatient"
+    },
+    {
+      "id": "PAT-004",
+      "patientId": "PAT-2024-004",
+      "name": "Thomas Jenkins",
+      "age": 74,
+      "gender": "Male",
+      "bloodGroup": "AB+",
+      "phone": "+1 (555) 901-2345",
+      "email": "thomas.j74@example.com",
+      "address": "502 Pine Grove Lane",
+      "emergencyContact": {
+        "name": "Sarah Jenkins",
+        "relation": "Daughter",
+        "phone": "+1 (555) 901-2346"
+      },
+      "medicalHistory": [
+        "COPD Stage II",
+        "Congestive Heart Failure",
+        "Atrial Fibrillation"
+      ],
+      "allergies": [
+        "Ciprofloxacin",
+        "Codeine"
+      ],
+      "currentMedications": [
+        "Furosemide 40mg",
+        "Apixaban 5mg",
+        "Tiotropium 18mcg"
+      ],
+      "vitalSigns": {
+        "bloodPressure": "108/64",
+        "heartRate": 98,
+        "spO2": 92,
+        "temperature": 38.4,
+        "respiratoryRate": 24,
+        "recordedAt": "2026-11-05 10:45"
+      },
+      "assignedDoctorId": "DOC-003",
+      "ward": "ICU",
+      "bedNumber": "ICU-03",
+      "registrationDate": "2026-11-03",
+      "status": "Emergency"
+    },
+    {
+      "id": "PAT-005",
+      "patientId": "PAT-2024-005",
+      "name": "Liam Alexander",
+      "age": 8,
+      "gender": "Male",
+      "bloodGroup": "O-",
+      "phone": "+1 (555) 678-1234",
+      "email": "alexander.family@example.com",
+      "address": "12 Maple Leaf Court",
+      "emergencyContact": {
+        "name": "Rachel Alexander",
+        "relation": "Mother",
+        "phone": "+1 (555) 678-1234"
+      },
+      "medicalHistory": [
+        "Febrile seizures (past)",
+        "Seasonal allergic rhinitis"
+      ],
+      "allergies": [
+        "Amoxicillin",
+        "Peanuts"
+      ],
+      "currentMedications": [
+        "Cetirizine 5mg syrup"
+      ],
+      "vitalSigns": {
+        "bloodPressure": "98/62",
+        "heartRate": 104,
+        "spO2": 99,
+        "temperature": 38.2,
+        "respiratoryRate": 22,
+        "recordedAt": "2026-11-05 11:20"
+      },
+      "assignedDoctorId": "DOC-005",
+      "ward": "Pediatric",
+      "bedNumber": "PED-01",
+      "registrationDate": "2026-11-04",
+      "status": "Inpatient"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "APP-101",
+      "patientId": "PAT-001",
+      "patientName": "Eleanor Vance",
+      "doctorId": "DOC-001",
+      "doctorName": "Dr. Sarah Smith",
+      "department": "Cardiology",
+      "date": "2026-11-05",
+      "timeSlot": "09:30 AM",
+      "reason": "Post-angioplasty follow up & echocardiogram review",
+      "status": "Completed",
+      "notes": "Patient feels comfortable, mild pedal edema resolving with diuretic.",
+      "createdAt": "2026-11-01"
+    },
+    {
+      "id": "APP-102",
+      "patientId": "PAT-003",
+      "patientName": "Sophia Chen",
+      "doctorId": "DOC-002",
+      "doctorName": "Dr. Marcus Vance",
+      "department": "Neurology",
+      "date": "2026-11-05",
+      "timeSlot": "11:00 AM",
+      "reason": "Recurrent atypical migraine and sensory disturbances",
+      "status": "In-Progress",
+      "notes": "Undergoing EEG review in clinic.",
+      "createdAt": "2026-11-02"
+    },
+    {
+      "id": "APP-103",
+      "patientId": "PAT-002",
+      "patientName": "Robert Martinez",
+      "doctorId": "DOC-003",
+      "doctorName": "Dr. Elena Rostova",
+      "department": "Pulmonology",
+      "date": "2026-11-05",
+      "timeSlot": "02:00 PM",
+      "reason": "Spirometry test and nocturnal cough assessment",
+      "status": "Scheduled",
+      "createdAt": "2026-11-03"
+    },
+    {
+      "id": "APP-104",
+      "patientId": "PAT-005",
+      "patientName": "Liam Alexander",
+      "doctorId": "DOC-005",
+      "doctorName": "Dr. Priya Nair",
+      "department": "Pediatrics",
+      "date": "2026-11-05",
+      "timeSlot": "03:30 PM",
+      "reason": "Persistent fever day 3 with mild wheezing",
+      "status": "Scheduled",
+      "createdAt": "2026-11-04"
+    },
+    {
+      "id": "APP-105",
+      "patientId": "PAT-004",
+      "patientName": "Thomas Jenkins",
+      "doctorId": "DOC-001",
+      "doctorName": "Dr. Sarah Smith",
+      "department": "Cardiology",
+      "date": "2026-11-06",
+      "timeSlot": "10:00 AM",
+      "reason": "Telemetry analysis and pacemaker interrogation",
+      "status": "Scheduled",
+      "createdAt": "2026-11-04"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "MED-001",
+      "name": "Amoxicillin & Clavulanate (Augmentin)",
+      "category": "Antibiotics",
+      "dosage": "625 mg Oral Tablet",
+      "stock": 140,
+      "minThreshold": 40,
+      "unitPrice": 18.5,
+      "expiryDate": "2027-08-15",
+      "batchNumber": "AUG-9921",
+      "manufacturer": "GlaxoSmithKline"
+    },
+    {
+      "id": "MED-002",
+      "name": "Atorvastatin Calcium (Lipitor)",
+      "category": "Cardiovascular / Statins",
+      "dosage": "20 mg Oral Tablet",
+      "stock": 220,
+      "minThreshold": 50,
+      "unitPrice": 12,
+      "expiryDate": "2028-02-10",
+      "batchNumber": "LIP-4412",
+      "manufacturer": "Pfizer"
+    },
+    {
+      "id": "MED-003",
+      "name": "Metformin Hydrochloride (Glucophage)",
+      "category": "Antidiabetic",
+      "dosage": "500 mg Extended Release",
+      "stock": 310,
+      "minThreshold": 60,
+      "unitPrice": 6.5,
+      "expiryDate": "2027-11-20",
+      "batchNumber": "MET-8831",
+      "manufacturer": "Merck Healthcare"
+    },
+    {
+      "id": "MED-004",
+      "name": "Furosemide (Lasix)",
+      "category": "Diuretics",
+      "dosage": "40 mg Oral / IV Ampoule",
+      "stock": 18,
+      "minThreshold": 35,
+      "unitPrice": 8.75,
+      "expiryDate": "2026-12-30",
+      "batchNumber": "LAS-1120",
+      "manufacturer": "Sanofi"
+    },
+    {
+      "id": "MED-005",
+      "name": "Warfarin Sodium (Coumadin)",
+      "category": "Anticoagulant",
+      "dosage": "5 mg Oral Tablet",
+      "stock": 12,
+      "minThreshold": 30,
+      "unitPrice": 14.2,
+      "expiryDate": "2027-04-18",
+      "batchNumber": "WAR-7734",
+      "manufacturer": "Bristol Myers Squibb"
+    },
+    {
+      "id": "MED-006",
+      "name": "Salbutamol / Albuterol Inhaler",
+      "category": "Respiratory / Bronchodilator",
+      "dosage": "100 mcg / dose (200 actuations)",
+      "stock": 65,
+      "minThreshold": 20,
+      "unitPrice": 24,
+      "expiryDate": "2027-10-01",
+      "batchNumber": "ALB-3390",
+      "manufacturer": "Cipla Respiratory"
+    },
+    {
+      "id": "MED-007",
+      "name": "Ceftriaxone Sodium IV",
+      "category": "Antibiotics / 3rd Gen Cephalosporin",
+      "dosage": "1g IV/IM Vial",
+      "stock": 8,
+      "minThreshold": 25,
+      "unitPrice": 32,
+      "expiryDate": "2027-05-14",
+      "batchNumber": "CEF-0092",
+      "manufacturer": "Roche Diagnostics"
+    },
+    {
+      "id": "MED-008",
+      "name": "Levothyroxine Sodium (Synthroid)",
+      "category": "Endocrinology / Thyroid Hormone",
+      "dosage": "75 mcg Tablet",
+      "stock": 180,
+      "minThreshold": 45,
+      "unitPrice": 9.5,
+      "expiryDate": "2028-01-30",
+      "batchNumber": "SYN-6621",
+      "manufacturer": "AbbVie"
+    }
+  ],
+  "bills": [
+    {
+      "id": "INV-2024-001",
+      "invoiceNumber": "INV-2024-001",
+      "patientId": "PAT-001",
+      "patientName": "Eleanor Vance",
+      "date": "2026-11-04",
+      "items": [
+        {
+          "description": "Cardiology Specialist Consultation",
+          "category": "Consultation",
+          "amount": 180
+        },
+        {
+          "description": "12-Lead Electrocardiogram (ECG)",
+          "category": "Laboratory",
+          "amount": 95
+        },
+        {
+          "description": "Atorvastatin 20mg & Lisinopril 10mg (30-day supply)",
+          "category": "Pharmacy",
+          "amount": 48
+        },
+        {
+          "description": "Cardiac Stepdown Monitoring Ward (2 Nights)",
+          "category": "Room",
+          "amount": 700
+        }
+      ],
+      "subtotal": 1023,
+      "tax": 51.15,
+      "discount": 50,
+      "total": 1024.15,
+      "status": "Paid",
+      "paymentMethod": "Medical Insurance (Aetna Health)",
+      "paidAt": "2026-11-04 16:30"
+    },
+    {
+      "id": "INV-2024-002",
+      "invoiceNumber": "INV-2024-002",
+      "patientId": "PAT-004",
+      "patientName": "Thomas Jenkins",
+      "date": "2026-11-05",
+      "items": [
+        {
+          "description": "Emergency Room Resuscitation Fee",
+          "category": "Consultation",
+          "amount": 450
+        },
+        {
+          "description": "Arterial Blood Gas & Sepsis Panel",
+          "category": "Laboratory",
+          "amount": 280
+        },
+        {
+          "description": "IV Ceftriaxone & IV Furosemide",
+          "category": "Pharmacy",
+          "amount": 165
+        },
+        {
+          "description": "ICU High Dependency Bed (1 Night)",
+          "category": "Room",
+          "amount": 950
+        }
+      ],
+      "subtotal": 1845,
+      "tax": 92.25,
+      "discount": 0,
+      "total": 1937.25,
+      "status": "Pending"
+    },
+    {
+      "id": "INV-2024-003",
+      "invoiceNumber": "INV-2024-003",
+      "patientId": "PAT-003",
+      "patientName": "Sophia Chen",
+      "date": "2026-11-05",
+      "items": [
+        {
+          "description": "Neurology Outpatient Consultation",
+          "category": "Consultation",
+          "amount": 160
+        },
+        {
+          "description": "Electroencephalogram (EEG) 30-min",
+          "category": "Laboratory",
+          "amount": 240
+        }
+      ],
+      "subtotal": 400,
+      "tax": 20,
+      "discount": 20,
+      "total": 400,
+      "status": "Partially Paid",
+      "paymentMethod": "Credit Card",
+      "paidAt": "2026-11-05 12:10"
+    }
+  ],
+  "medicalRecords": [
+    {
+      "id": "REC-001",
+      "patientId": "PAT-001",
+      "patientName": "Eleanor Vance",
+      "doctorId": "DOC-001",
+      "doctorName": "Dr. Sarah Smith",
+      "date": "2026-11-04",
+      "diagnosis": "Hypertensive Heart Disease with resolving mild cardiac failure",
+      "symptoms": [
+        "Mild exertional dyspnea",
+        "Ankle swelling (grade 1)",
+        "Fatigue"
+      ],
+      "soapNotes": {
+        "subjective": "Patient reports improved breathing when climbing stairs. Denies chest pain, orthopnea, or nocturnal awakening.",
+        "objective": "BP 138/84, HR 78 bpm, SpO2 97% on room air. S1/S2 regular, no S3 gallop. Trace bilateral pedal edema.",
+        "assessment": "NYHA Class II Heart Failure, clinically compensating well on oral neurohormonal blockade.",
+        "plan": "1. Continue Atorvastatin 20mg and Lisinopril 10mg daily. 2. Low-sodium diet (<2g/day). 3. Repeat BNP in 4 weeks."
+      },
+      "icdCodes": [
+        {
+          "code": "I11.0",
+          "description": "Hypertensive heart disease with heart failure"
+        },
+        {
+          "code": "I50.22",
+          "description": "Chronic systolic (congestive) heart failure"
+        }
+      ],
+      "prescriptions": [
+        {
+          "medicine": "Lisinopril",
+          "dosage": "10 mg",
+          "frequency": "Once daily in the morning",
+          "duration": "30 days"
+        },
+        {
+          "medicine": "Atorvastatin",
+          "dosage": "20 mg",
+          "frequency": "At bedtime",
+          "duration": "30 days"
+        }
+      ],
+      "labReports": [
+        {
+          "testName": "Serum Creatinine",
+          "result": "1.05 mg/dL",
+          "normalRange": "0.6 - 1.2 mg/dL",
+          "status": "Normal"
+        },
+        {
+          "testName": "eGFR",
+          "result": "72 mL/min/1.73m2",
+          "normalRange": "> 60 mL/min",
+          "status": "Normal"
+        },
+        {
+          "testName": "NT-proBNP",
+          "result": "340 pg/mL",
+          "normalRange": "< 450 pg/mL",
+          "status": "Normal"
+        }
+      ],
+      "doctorObservations": "Patient is cooperative and compliant with dietary salt restrictions.",
+      "dischargeSummary": {
+        "patientId": "PAT-001",
+        "status": "Draft",
+        "dischargeDiagnosis": "Stabilized Heart Failure",
+        "id": "DS-2024-002",
+        "summaryNumber": "DS-2024-002"
+      }
+    }
+  ],
+  "beds": [
+    {
+      "id": "BED-1",
+      "ward": "ICU",
+      "bedNumber": "ICU-01",
+      "type": "ICU",
+      "status": "Available"
+    },
+    {
+      "id": "BED-2",
+      "ward": "ICU",
+      "bedNumber": "ICU-02",
+      "type": "ICU",
+      "status": "Available"
+    },
+    {
+      "id": "BED-3",
+      "ward": "ICU",
+      "bedNumber": "ICU-03",
+      "type": "ICU",
+      "status": "Occupied",
+      "patientId": "PAT-004",
+      "patientName": "Thomas Jenkins",
+      "admittedAt": "2026-11-03"
+    },
+    {
+      "id": "BED-4",
+      "ward": "ICU",
+      "bedNumber": "ICU-04",
+      "type": "ICU",
+      "status": "Maintenance"
+    },
+    {
+      "id": "BED-5",
+      "ward": "Cardiac Stepdown",
+      "bedNumber": "CSD-01",
+      "type": "Cardiac Stepdown",
+      "status": "Available"
+    },
+    {
+      "id": "BED-6",
+      "ward": "Cardiac Stepdown",
+      "bedNumber": "CSD-02",
+      "type": "Cardiac Stepdown",
+      "status": "Available"
+    },
+    {
+      "id": "BED-7",
+      "ward": "Cardiac Stepdown",
+      "bedNumber": "CSD-03",
+      "type": "Cardiac Stepdown",
+      "status": "Reserved"
+    },
+    {
+      "id": "BED-8",
+      "ward": "Cardiac Stepdown",
+      "bedNumber": "CSD-04",
+      "type": "Cardiac Stepdown",
+      "status": "Occupied",
+      "patientId": "PAT-001",
+      "patientName": "Eleanor Vance",
+      "admittedAt": "2026-10-12"
+    },
+    {
+      "id": "BED-9",
+      "ward": "General Ward A",
+      "bedNumber": "GWA-01",
+      "type": "General",
+      "status": "Available"
+    },
+    {
+      "id": "BED-10",
+      "ward": "General Ward A",
+      "bedNumber": "GWA-02",
+      "type": "General",
+      "status": "Occupied",
+      "patientId": "PAT-002",
+      "patientName": "Robert Martinez",
+      "admittedAt": "2026-10-28"
+    },
+    {
+      "id": "BED-11",
+      "ward": "General Ward A",
+      "bedNumber": "GWA-03",
+      "type": "General",
+      "status": "Available"
+    },
+    {
+      "id": "BED-12",
+      "ward": "General Ward A",
+      "bedNumber": "GWA-04",
+      "type": "General",
+      "status": "Available"
+    },
+    {
+      "id": "BED-13",
+      "ward": "Pediatric",
+      "bedNumber": "PED-01",
+      "type": "Pediatric",
+      "status": "Occupied",
+      "patientId": "PAT-005",
+      "patientName": "Liam Alexander",
+      "admittedAt": "2026-11-04"
+    },
+    {
+      "id": "BED-14",
+      "ward": "Pediatric",
+      "bedNumber": "PED-02",
+      "type": "Pediatric",
+      "status": "Available"
+    },
+    {
+      "id": "BED-15",
+      "ward": "Emergency",
+      "bedNumber": "ER-BAY-1",
+      "type": "Emergency",
+      "status": "Available"
+    },
+    {
+      "id": "BED-16",
+      "ward": "Emergency",
+      "bedNumber": "ER-BAY-2",
+      "type": "Emergency",
+      "status": "Available"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "LOG-1793900612480-164",
+      "timestamp": "2026-11-05 17:43:32",
+      "userId": "USR-001",
+      "userName": "Aaditya Sahay",
+      "userRole": "admin",
+      "action": "USER_LOGIN",
+      "module": "Authentication",
+      "details": "Admin Aaditya Sahay logged in via Secure Clinical Protocol."
+    },
+    {
+      "id": "LOG-001",
+      "timestamp": "2026-11-05 08:30:15",
+      "userId": "USR-001",
+      "userName": "Aaditya Sahay",
+      "userRole": "admin",
+      "action": "SYSTEM_BOOT",
+      "module": "Core System",
+      "details": "AI-HMS Core Services & Database initialized in verified state."
+    },
+    {
+      "id": "LOG-002",
+      "timestamp": "2026-11-05 09:12:44",
+      "userId": "USR-003",
+      "userName": "Chloe Lin",
+      "userRole": "receptionist",
+      "action": "APPOINTMENT_SCHEDULED",
+      "module": "Appointments",
+      "details": "Scheduled appointment APP-103 for patient Robert Martinez with Dr. Elena Rostova."
+    },
+    {
+      "id": "LOG-003",
+      "timestamp": "2026-11-05 09:45:10",
+      "userId": "USR-002",
+      "userName": "Dr. Sarah Smith",
+      "userRole": "doctor",
+      "action": "CLINICAL_SCRIBE_SAVED",
+      "module": "AI Clinical Scribe",
+      "details": "Approved SOAP note for patient Eleanor Vance (PAT-001)."
+    },
+    {
+      "id": "LOG-004",
+      "timestamp": "2026-11-05 10:15:33",
+      "userId": "USR-001",
+      "userName": "Aaditya Sahay",
+      "userRole": "admin",
+      "action": "PHARMACY_STOCK_ALERT",
+      "module": "Pharmacy",
+      "details": "Low stock notification generated for Ceftriaxone Sodium IV (8 units remaining)."
+    }
+  ],
+  "dischargeSummaries": [
+    {
+      "patientId": "PAT-001",
+      "status": "Draft",
+      "dischargeDiagnosis": "Stabilized Heart Failure",
+      "id": "DS-2024-002",
+      "summaryNumber": "DS-2024-002"
+    },
+    {
+      "id": "DS-2024-001",
+      "summaryNumber": "DS-2024-001",
+      "patientId": "PAT-001",
+      "patientName": "Eleanor Vance",
+      "patientMrn": "PAT-2024-001",
+      "age": 62,
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "admissionDate": "2026-10-12",
+      "dischargeDate": "2026-11-05",
+      "attendingDoctorId": "DOC-001",
+      "attendingDoctorName": "Dr. Sarah Smith",
+      "department": "Cardiology",
+      "wardBed": "Cardiac Stepdown (CSD-04)",
+      "admissionDiagnosis": "Acute Decompensated Congestive Heart Failure, NYHA Class III",
+      "dischargeDiagnosis": "Hypertensive Cardiomyopathy with Compensated Systolic Heart Failure (NYHA Class II); Type 2 Diabetes Mellitus",
+      "secondaryDiagnoses": [
+        "Essential Primary Hypertension",
+        "Coronary Artery Disease",
+        "Dyslipidemia"
+      ],
+      "clinicalCourse": "Patient admitted on 2026-10-12 presenting with progressive exertional dyspnea, 2-pillow orthopnea, and bilateral lower extremity edema (Grade 2). Inpatient bedside echocardiography and serial cardiorespiratory telemetry initiated. Patient received IV loop diuresis resulting in net negative 4.2 liters fluid loss. Serial daily examinations demonstrated resolution of lung crackles, softening of heart sounds without gallop, and reduction in ankle edema. Patient ambulates room corridors without exertional desaturation (SpO2 96-98% room air). Baseline serum creatinine maintained stable at 1.05 mg/dL. Discharged in stable, clinically compensated condition.",
+      "diagnosticFindings": "12-lead ECG: Normal sinus rhythm, rate 74 bpm, left ventricular hypertrophy voltage criteria. Transthoracic Echo: LVEF 48%, mild mitral regurgitation. NT-proBNP: Decreased from 1,420 pg/mL on admission to 340 pg/mL pre-discharge. Creatinine: 1.05 mg/dL; eGFR: 72 mL/min; K+: 4.3 mEq/L.",
+      "proceduresPerformed": [
+        "Continuous Cardiorespiratory Telemetry Monitoring",
+        "Serial 12-Lead Electrocardiography (ECG)",
+        "Bedside Transthoracic Echocardiographic Evaluation",
+        "Controlled Intravenous Diuretic Protocol & Electrolyte Titration"
+      ],
+      "dischargeCondition": "Stable & Ambulatory",
+      "dischargeMedications": [
+        {
+          "medicine": "Lisinopril",
+          "dosage": "10 mg",
+          "frequency": "Once daily in the morning",
+          "duration": "30 days (Refills x 3)",
+          "instructions": "Take with or without food. Monitor home blood pressure weekly."
+        },
+        {
+          "medicine": "Atorvastatin Calcium",
+          "dosage": "20 mg",
+          "frequency": "Once daily at bedtime",
+          "duration": "30 days (Refills x 5)",
+          "instructions": "Lipid stabilization. Report unexplained muscle soreness."
+        },
+        {
+          "medicine": "Metformin Hydrochloride",
+          "dosage": "500 mg Extended Release",
+          "frequency": "Once daily with evening meal",
+          "duration": "30 days",
+          "instructions": "Glycemic control. Hold if undergoing contrast imaging or acute illness."
+        }
+      ],
+      "dietaryRestrictions": "Strict cardiac low-sodium diet (< 2,000 mg sodium per day). Fluid intake moderate (~1.5 to 2.0 L/day). Daily morning weight log; contact clinic if weight increases by > 3 lbs in 24 hours.",
+      "activityRestrictions": "Light progressive walking permitted. Avoid strenuous aerobic strain, heavy lifting (> 15 lbs), or extreme temperature exposure for 14 days.",
+      "warningSigns": [
+        "Sudden recurrence or worsening of shortness of breath (especially when lying flat)",
+        "Precordial chest tightness, heaviness, or rapid irregular palpitations",
+        "Rapid sudden weight gain (> 3 lbs in 1 day or > 5 lbs in 1 week)",
+        "Persistent lightheadedness, dizziness, or near-fainting sensations"
+      ],
+      "followUpPlan": "Post-discharge Cardiology clinic appointment with Dr. Sarah Smith on 2026-11-12 at 10:00 AM (Suite 302). Pre-visit basic metabolic panel (BMP) scheduled 48 hours prior.",
+      "physicianAttestation": "I, Dr. Sarah Smith, MD, FACC, certify that I have reviewed the inpatient clinical course, laboratory panels, diagnostic studies, and medication orders. The patient meets objective medical criteria for safe discharge to home with outpatient transitional nursing follow-up.",
+      "signedAt": "2026-11-05 11:30",
+      "status": "Finalized"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AI-HMS — Intelligent Hospital Management System",
+  "description": "Enterprise-grade AI-powered Hospital Management System featuring 10 clinical and operational AI modules, role-based workflows for Admins, Doctors, and Receptionists, Electronic Health Records, and automated pharmacy and billing.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
