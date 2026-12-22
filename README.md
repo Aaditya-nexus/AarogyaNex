@@ -1,4 +1,4 @@
-# AI-HMS — Intelligent Hospital Management System
+# AI-HMS — Intelligent Health care Management System
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Status: Production-Grade](https://img.shields.io/badge/Status-Production--Ready-emerald.svg)]()
