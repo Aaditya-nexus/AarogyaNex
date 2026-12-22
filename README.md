@@ -1,142 +1,82 @@
-# AI-HMS — Intelligent Health care Management System
+# 🏥 AarogyaNex — Intelligent Health Care Management System (IHCMS / AI-HMS)
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Status: Production-Grade](https://img.shields.io/badge/Status-Production--Ready-emerald.svg)]()
-[![Stack: React + Node + FastAPI](https://img.shields.io/badge/Full--Stack-React%20%7C%20FastAPI%20%7C%20Node-cyan.svg)]()
+![Version](https://img.shields.io/badge/version-2.4.0-blue.svg)
+![Built with](https://img.shields.io/badge/Google%20Maps%20Platform-Places%20%26%20Routes%20API-green.svg)
+![Powered by](https://img.shields.io/badge/AI-Gemini%20Maps%20Grounding-orange.svg)
 
-AI-HMS is a centralized, enterprise-grade AI-powered Hospital Management System. It unites conventional hospital operations (patient registration, doctor scheduling, conflict-free appointment booking, electronic medical records, pharmacy inventory, itemized billing, and bed occupancy) with **10 specialized clinical and operational AI services**.
-
----
-
-## 🏥 Key Features & Architecture
-
-### 1. Three Core Role-Based Dashboards
-- **Admin**: Full hospital overview, doctors and staff management, ward census, pharmacy reorder thresholds, financial billing, operational telemetry, and audit compliance logs.
-- **Doctor**: Assigned inpatient and outpatient rosters, full electronic health records (EHR), vital sign trends, consultation documentation, automated SOAP scribing, emergency triage clinical decision support, imaging screening review, and prescription generation.
-- **Receptionist**: Fast patient intake registration with auto-generated medical record numbers (`PAT-2024-XXX`), doctor availability schedules, real-time appointment booking with doctor schedule conflict prevention, and invoice receipt generation.
+**AarogyaNex** is an intelligent, role-based hospital and healthcare management system designed to streamline patient care, doctor appointments, hospital discovery, and pharmacy searches with wide-range geolocation capabilities.
 
 ---
 
-### 2. Ten Fully Functional AI Clinical & Operational Modules
+## ✨ Key Features
 
-1. **AI Receptionist & Multilingual Concierge (`/api/v1/ai/chat`)**
-   - Natural language voice interaction via browser Web Speech API.
-   - Answers hospital FAQs, clinic hours, insurance policies, and department routing.
-   - Multilingual support (English, Spanish, French, German, Chinese, Hindi).
-   - Preliminary symptom triage intake with automated safety notices.
+### 🔐 Role-Based Health Care Login
+Secure, tailored access portals for three distinct user roles:
+* **Admin Portal:** Password-protected administrative access.
+* **Doctor Portal:** Password-protected portal for medical staff.
+* **Patient Portal:** Streamlined passwordless sign-in for patients.
 
-2. **AI Emergency Triage Clinical Assistant (`/api/v1/ai/triage`)**
-   - Transparent clinical urgency scoring based on blood pressure, pulse, SpO2, temperature, respiratory rate, age, and red flag chief complaints.
-   - Factors explanation breakdown and automated station routing (Resuscitation Red Zone, Urgent Yellow Zone, Fast Track Green Zone).
+| Role | Login ID | Name | Password |
+| :--- | :--- | :--- | :--- |
+| **Admin** | `ADM-001` | Aaditya Sahay | `adi17` |
+| **Doctor** | `DOC-001` | Dr. Sarah Smith | `doc@2026` |
+| **Patient** | `PAT-001` | Eleanor Vance | *No Password* |
 
-3. **AI Ambient Clinical Scribe (`/api/v1/ai/scribe`)**
-   - Voice dictation or dialogue transcript conversion into structured SOAP notes (Subjective, Objective, Assessment, Plan).
-   - Physician review interface with one-click electronic sign-off and EHR persistence.
+> *Note: Change or remove demo credentials before deploying to a production environment.*
 
-4. **Automated Medical Coding (`/api/v1/ai/coding`)**
-   - Maps clinical narratives to ICD-10 diagnostic codes and CPT procedural billing codes.
-   - Provides confidence percentages, standardized descriptions, and clinical rationale.
+### 💊 Nearby Pharmacies (Up to 1000 km · All Directions)
+* **Live Pharmacy Name & City Search:** Search pharmacies by store name, city/area name, or both, with city-wide Google Maps results and a one-click reset back to GPS nearby.
+* **360° Compass Coverage:** Filter across all 8 compass directions (`N, NE, E, SE, S, SW, W, NW`) or select **All Directions (360°)**.
+* **Radial Search Zones:** Implements multi-directional radial search zones with direction badges and formatted drive times while respecting the Google Places API (New) 50 km per-circle limit.
 
-5. **Smart Drug Interaction & Allergy Safety Checker (`/api/v1/ai/drug-safety`)**
-   - Cross-checks multi-drug regimens against patient documented allergies (e.g., Penicillin cross-reactivity).
-   - Intercepts fatal drug-drug interactions (e.g., Warfarin + NSAID hemorrhage risks, ACEi + Spironolactone hyperkalemia).
-   - Validates renal function adjustments against patient eGFR.
+### 🗺️ Hospital Finder & Directions (Up to 500 km)
+* Wide-range location selectors up to **500 km** with multi-directional search coverage, distance filtering, compass bearings, and **Gemini Maps grounding** range awareness.
 
-6. **AI Medical Imaging Screening Demonstration (`/api/v1/ai/imaging`)**
-   - Evaluates digital chest radiographs and CT studies.
-   - Extracts cardiothoracic ratio, opacity / consolidation probability, and pleural effusion indicators with transparent research demonstration notices.
+### 📅 Appointments & Doctor Search
+* **Live Doctor Search:** Search doctors directly by name in the Appointments section.
+* **Instant Overview & Booking:** View doctor timings, indicative OPD fees, contact numbers, directions, and book appointments instantly.
+* **Location Range:** Supports appointment searches across a **500 km** radius.
 
-7. **Predictive Bed Allocation & Length-of-Stay (LOS) (`/api/v1/ai/bed-prediction`)**
-   - Machine learning operational regression model predicting inpatient duration based on primary diagnosis, age, acuity, and comorbidity indices.
-   - Ward occupancy forecasting and planned discharge queue.
-
-8. **OPD Appointment No-Show Predictor (`/api/v1/ai/no-show`)**
-   - Logistic risk estimation based on historical attendance rates, lead time, day of week, and travel distance.
-   - Actionable non-punitive intervention recommendations (SMS confirmations, telehealth alternatives).
-
-9. **Early Clinical Deterioration & Sepsis Warning (`/api/v1/ai/monitoring`)**
-   - Standardized National Early Warning Score 2 (NEWS2) algorithm monitoring continuous vitals.
-   - Automatic sepsis screening trigger and nursing escalation protocols.
-
-10. **30-Day Hospital Readmission Risk (`/api/v1/ai/readmission`)**
-    - LACE+ index calculation (Length of Stay, Acuity of Admission, Charlson Comorbidity, Emergency Department visits).
-    - High-risk discharge identification and customized transition-of-care plans.
+### 👥 Project Synopsis & Team Modal
+* Dedicated overview and team directory accessible directly from both the **login screen** and the **main dashboard**.
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Tech Stack & APIs
 
-- **Frontend**: React 19, Vite, Tailwind CSS v4, Lucide React icons, Recharts analytics, Canvas Confetti.
-- **Backend & API**: Node.js + Express 4 (`server.ts`) with Vite middleware integration; companion Python FastAPI + Pydantic backend (`backend/server.py`).
-- **Database**: Document store with automatic JSON disk persistence (`hospital_db.json`) and MongoDB / PostgreSQL adapters.
-- **Speech Integration**: Browser Web Speech API (speech recognition and synthesis).
-
----
-
-## 🚀 Quickstart & Local Installation
-
-### Running with Node.js & Vite (Default In-App Runtime)
-```bash
-# 1. Install dependencies
-npm install
-
-# 2. Start the unified full-stack server on port 3000
-npm run dev
-```
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-### Running with Python FastAPI & MongoDB (Optional Backend)
-```bash
-# 1. Create a Python virtual environment
-python3 -m venv venv
-source venv/bin/activate
-
-# 2. Install Python requirements
-pip install -r backend/requirements.txt
-
-# 3. Start the FastAPI server on port 8000
-python3 backend/server.py
-```
-
-### Running with Docker Compose
-```bash
-docker-compose up --build
-```
+Built using modern Google Maps Platform libraries (no legacy `PlacesService`, `DirectionsService`, or `google.maps.Marker` APIs):
+* **Maps JavaScript API:** `@vis.gl/react-google-maps` & `AdvancedMarker`
+* **Places API (New):** `Place.searchNearby` & `Place.searchByText`
+* **Routes API:** `Route.computeRoutes`
+* **AI Integration:** Gemini Maps grounding
 
 ---
 
-## 🔑 Demo Access Profiles
+## 🔒 Architecture, Privacy & Compliance
 
-Switch roles instantly from the top-left sidebar switcher:
-| Role | Demo Email | Capabilities |
-| :--- | :--- | :--- |
-| **Admin** | `admin@aihms.org` | Full hospital access, system telemetry, audit compliance logs |
-| **Doctor** | `doctor.smith@aihms.org` | Assigned patients, EHR, SOAP scribe, triage, imaging, drug safety |
-| **Receptionist** | `reception@aihms.org` | Patient registration, doctor schedule booking, billing receipts |
+* **API Safety:** Wide-range 500 km / 1000 km searches fan out using bounded `<= 50,000 m` circle zones per request.
+* **API Key Security:** Always restrict your Google Maps API key to your HTTP referrers and designated APIs in Google Cloud Console.
+* **User Consent:** Real-time geolocation access requires explicit, revocable user consent.
+* **Data Handling:** Live Google Maps content is displayed transiently without scraping, bulk caching, or AI model training.
+* **Terms & Disclaimers:** Use of Google Maps Platform APIs is subject to the Google Maps Platform Terms of Service and Acceptable Use Policy. *Google Maps Platform is not intended for HIPAA-regulated medical record storage or emergency dispatch routing.*
 
 ---
 
-## 🌐 Cloud Deployment Guide
+## 👨‍💻 Team
 
-### Deploying Frontend to Vercel
-1. Push the codebase to a GitHub repository:
+**Created & Architected by:** Aaditya Sahay (*Lead Architect & Full-Stack Engineer*)
+
+* **Aaditya Sahay**
+* **Anish Kumar Sinha**
+* **Lakshya Kumar**
+* **Abhinav Kumar Pandey**
+* **Shourya Suman**
+
+---
+
+## 🚀 Getting Started
+
+1. **Clone the repository:**
    ```bash
-   git init
-   git add .
-   git commit -m "feat: AI-HMS Initial Release"
-   git remote add origin https://github.com/your-username/AI-HMS.git
-   git push -u origin main
-   ```
-2. Import the repository in [Vercel](https://vercel.com).
-3. Set Build Command to `npm run build` and Output Directory to `dist`.
-
-### Deploying Backend to Render or Railway
-1. Create a Web Service on [Render](https://render.com).
-2. Choose Environment: `Python` (or `Node`).
-3. Set Start Command: `uvicorn backend.server:app --host 0.0.0.0 --port $PORT`.
-4. Add Environment Variable: `MONGODB_URI` pointing to MongoDB Atlas.
-
----
-
-## 📄 License
-This project is licensed under the Apache 2.0 License.
+   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+   cd <your-repo-name>
